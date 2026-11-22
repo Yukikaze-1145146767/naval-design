@@ -1,0 +1,15 @@
+{
+  "format": "naval-design",
+  "version": 1,
+  "name": "解析验证：方箱尾倾 0.02 坡度",
+  "year": 1910,
+  "water_density_kg_m3": 1025,
+  "kinematic_viscosity_m2_s": 0.00000119,
+  "speed_knots": 0,
+  "stations": [
+    {"x_m": 0, "offsets": [{"z_m": 0, "half_breadth_m": 5}, {"z_m": 10, "half_breadth_m": 5}]},
+    {"x_m": 100, "offsets": [{"z_m": 0, "half_breadth_m": 5}, {"z_m": 10, "half_breadth_m": 5}]}
+  ],
+  "weights": [{"name": "偏艉重量", "mass_kg": 5125000, "x_m": 53.304, "y_m": 0, "z_m": 4}],
+  "tank_free_surfaces": []
+}

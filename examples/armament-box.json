@@ -1,0 +1,116 @@
+{
+  "armament": [
+    {
+      "name": "双联装主炮组（设计占位假设）",
+      "source_note": "示例：整座 20000 kg、每发完整弹药 60 kg 均为用户设计输入，不是历史型号数据",
+      "mount_count": 2,
+      "barrels_per_mount": 3,
+      "rounds_per_barrel": 100,
+      "caliber_mm": 203,
+      "mount_mass_kg": 20000,
+      "round_mass_kg": 60,
+      "x_m": 40,
+      "y_m": 0,
+      "z_m": 12,
+      "length_m": 8,
+      "magazine_x_m": 60,
+      "magazine_y_m": 0,
+      "magazine_z_m": 2,
+      "magazine_length_m": 12
+    }
+  ],
+  "armour": [],
+  "format": "naval-design",
+  "kinematic_viscosity_m2_s": 0.00000119,
+  "name": "方箱武备验证：2 座 × 3 管 × 100 发",
+  "openings": [],
+  "propulsion": {
+    "auxiliary_kw": 100,
+    "auxiliary_sfc_kg_kwh": 0.5,
+    "cruise_knots": 12,
+    "enabled": false,
+    "fuel_curve": [
+      {
+        "kg_per_kwh": 1.1,
+        "load_fraction": 0
+      },
+      {
+        "kg_per_kwh": 0.65,
+        "load_fraction": 0.25
+      },
+      {
+        "kg_per_kwh": 0.5,
+        "load_fraction": 0.5
+      },
+      {
+        "kg_per_kwh": 0.45,
+        "load_fraction": 1
+      }
+    ],
+    "fuel_kg": 600000,
+    "fuel_x_m": 60,
+    "fuel_z_m": 2,
+    "installed_shaft_kw": 30000,
+    "machinery_kg_per_kw": 30,
+    "machinery_x_m": 60,
+    "machinery_z_m": 3,
+    "propulsive_efficiency": 0.6,
+    "reserve_fraction": 0.1,
+    "sea_margin": 0.15,
+    "transmission_efficiency": 0.98,
+    "type": "geared_turbine"
+  },
+  "resistance": {
+    "allow_extrapolation": false,
+    "appendage_area_m2": 0,
+    "appendage_factor": 1.5,
+    "bulb_area_m2": 0,
+    "bulb_center_z_m": 0,
+    "enabled": false,
+    "roughness_m": 0.00015,
+    "stern_coefficient": 0
+  },
+  "speed_knots": 0,
+  "stations": [
+    {
+      "x_m": 0,
+      "offsets": [
+        {
+          "z_m": 0,
+          "half_breadth_m": 5
+        },
+        {
+          "z_m": 10,
+          "half_breadth_m": 5
+        }
+      ]
+    },
+    {
+      "x_m": 100,
+      "offsets": [
+        {
+          "z_m": 0,
+          "half_breadth_m": 5
+        },
+        {
+          "z_m": 10,
+          "half_breadth_m": 5
+        }
+      ]
+    }
+  ],
+  "tank_free_surfaces": [],
+  "version": 5,
+  "water_density_kg_m3": 1025,
+  "weights": [
+    {
+      "name": "船体与设备（解析算例给定重量）",
+      "mass_kg": 5125000,
+      "x_m": 50,
+      "y_m": 0,
+      "z_m": 4,
+      "length_m": 0
+    }
+  ],
+  "year": 1910
+}

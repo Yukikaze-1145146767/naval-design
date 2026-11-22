@@ -1,0 +1,17 @@
+{
+  "format": "naval-design",
+  "version": 1,
+  "name": "方箱解析验证：100 × 10 × 10 m",
+  "year": 1910,
+  "water_density_kg_m3": 1025,
+  "kinematic_viscosity_m2_s": 0.000001,
+  "speed_knots": 0,
+  "stations": [
+    {"x_m": 0, "offsets": [{"z_m": 0, "half_breadth_m": 5}, {"z_m": 10, "half_breadth_m": 5}]},
+    {"x_m": 100, "offsets": [{"z_m": 0, "half_breadth_m": 5}, {"z_m": 10, "half_breadth_m": 5}]}
+  ],
+  "weights": [
+    {"name": "解析算例的给定重量", "mass_kg": 5125000, "x_m": 50, "y_m": 0, "z_m": 4}
+  ],
+  "tank_free_surfaces": []
+}
